@@ -1,0 +1,8 @@
+# One search term per line. A CVE matches if its ID, vendor, product,
+# KEV name or description contains any term (case-insensitive).
+# Use it with:  cvetrack recent -w watchlist.txt
+nginx
+openssl
+fortinet
+microsoft exchange
+wordpress

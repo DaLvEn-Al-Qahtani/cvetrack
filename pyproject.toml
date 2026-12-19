@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvetrack"
+dynamic = ["version"]
+description = "Track new and actively exploited CVEs, prioritised with CISA KEV and EPSS."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "DaLvEn-Al-Qahtani" }]
+keywords = ["security", "cve", "vulnerability", "nvd", "cisa-kev", "epss", "threat-intelligence"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+
+[project.optional-dependencies]
+truststore = ["truststore>=0.9"]
+
+[project.urls]
+Homepage = "https://github.com/DaLvEn-Al-Qahtani/cvetrack"
+
+[project.scripts]
+cvetrack = "cvetrack.cli:main"
+
+[tool.setuptools]
+packages = ["cvetrack"]
+
+[tool.setuptools.dynamic]
+version = { attr = "cvetrack.__version__" }

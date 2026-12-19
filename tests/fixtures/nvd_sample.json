@@ -1,0 +1,71 @@
+{
+  "resultsPerPage": 3,
+  "startIndex": 0,
+  "totalResults": 3,
+  "format": "NVD_CVE",
+  "version": "2.0",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "id": "CVE-2021-44228",
+        "published": "2021-12-10T10:15:09.143",
+        "vulnStatus": "Analyzed",
+        "descriptions": [
+          {"lang": "es", "value": "Apache Log4j2 ..."},
+          {"lang": "en", "value": "Apache Log4j2   JNDI features do not protect against attacker controlled LDAP endpoints."}
+        ],
+        "metrics": {
+          "cvssMetricV31": [
+            {"source": "nvd@nist.gov", "type": "Primary",
+             "cvssData": {"version": "3.1", "baseScore": 10.0, "baseSeverity": "CRITICAL"}}
+          ],
+          "cvssMetricV2": [
+            {"source": "nvd@nist.gov", "type": "Primary", "baseSeverity": "HIGH",
+             "cvssData": {"version": "2.0", "baseScore": 9.3}}
+          ]
+        },
+        "weaknesses": [
+          {"description": [{"lang": "en", "value": "CWE-917"}, {"lang": "en", "value": "NVD-CWE-Other"}]},
+          {"description": [{"lang": "en", "value": "CWE-502"}]}
+        ],
+        "configurations": [
+          {"nodes": [{"cpeMatch": [
+            {"vulnerable": true, "criteria": "cpe:2.3:o:siemens:6bk1602-0aa12-0tp0_firmware:*:*:*:*:*:*:*:*"},
+            {"vulnerable": true, "criteria": "cpe:2.3:a:apache:log4j:*:*:*:*:*:*:*:*"},
+            {"vulnerable": true, "criteria": "cpe:2.3:a:apache:log4j:2.0:beta9:*:*:*:*:*:*"},
+            {"vulnerable": false, "criteria": "cpe:2.3:o:linux:linux_kernel:-:*:*:*:*:*:*:*"}
+          ]}]}
+        ],
+        "references": [
+          {"url": "https://logging.apache.org/log4j/2.x/security.html"},
+          {"url": "https://logging.apache.org/log4j/2.x/security.html"}
+        ]
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-0001",
+        "published": "2026-12-17T15:21:08.407",
+        "vulnStatus": "Awaiting Analysis",
+        "descriptions": [{"lang": "en", "value": "Example product allows local code execution."}],
+        "metrics": {
+          "cvssMetricV40": [
+            {"source": "cna@example.com", "type": "Secondary",
+             "cvssData": {"version": "4.0", "baseScore": 8.5, "baseSeverity": "HIGH"}}
+          ]
+        },
+        "references": []
+      }
+    },
+    {
+      "cve": {
+        "id": "CVE-2026-0002",
+        "published": "2026-12-18T09:00:00.000",
+        "vulnStatus": "Received",
+        "descriptions": [{"lang": "en", "value": "Not scored yet."}],
+        "metrics": {},
+        "references": []
+      }
+    }
+  ]
+}
