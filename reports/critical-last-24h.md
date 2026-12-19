@@ -1,6 +1,6 @@
 ## CVEs published in the last 1 day(s), CVSS >= 9
 
-_Generated 2026-12-19 09:20 UTC by cvetrack._
+_Generated 2026-12-19 09:22 UTC by cvetrack._
 
 **P1** 8 · **P2** 0 · **P3** 47 · **P4** 0 · **Total** 55
 

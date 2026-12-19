@@ -1,6 +1,6 @@
 ## Added to CISA KEV in the last 7 day(s)
 
-_Generated 2026-12-19 09:20 UTC by cvetrack._
+_Generated 2026-12-19 09:22 UTC by cvetrack._
 
 **P1** 37 · **P2** 0 · **P3** 0 · **P4** 0 · **Total** 37
 
