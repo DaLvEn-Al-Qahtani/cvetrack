@@ -1,14 +1,14 @@
 ## Added to CISA KEV in the last 7 day(s)
 
-_Generated 2026-12-20 10:54 UTC by cvetrack._
+_Generated 2026-12-21 13:11 UTC by cvetrack._
 
 **P1** 37 · **P2** 0 · **P3** 0 · **P4** 0 · **Total** 37
 
 | Priority | CVE | CVSS | EPSS | KEV | Affects | Summary |
 |---|---|---|---|---|---|---|
 | P1 | [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | 9.8 | 99.8% | yes | Zyxel Multiple Firewalls | Zyxel Multiple Firewalls Improper Authentication Vulnerability |
-| P1 | [CVE-2025-29927](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | 9.1 | 99.5% | yes | Vercel Next.js | Vercel Next.js Improper Authorization Vulnerability |
-| P1 | [CVE-2025-4123](https://nvd.nist.gov/vuln/detail/CVE-2025-4123) | 6.1 | 98.7% | yes | Grafana Grafana | Grafana Cross-Site Scripting and Open Redirect Vulnerability |
+| P1 | [CVE-2025-29927](https://nvd.nist.gov/vuln/detail/CVE-2025-29927) | 9.1 | 99.7% | yes | Vercel Next.js | Vercel Next.js Improper Authorization Vulnerability |
+| P1 | [CVE-2025-4123](https://nvd.nist.gov/vuln/detail/CVE-2025-4123) | 6.1 | 98.8% | yes | Grafana Grafana | Grafana Cross-Site Scripting and Open Redirect Vulnerability |
 | P1 | [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | 9.8 | 85.6% | yes | Broadcom VMware vCenter Server | Broadcom VMware vCenter Server Improper Authentication Vulnerability |
 | P1 | [CVE-2026-145705](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) | 7.5 | 80.8% | yes | Microsoft Windows | Microsoft Windows Out-of-bounds Read Vulnerability |
 | P1 | [CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | 9.8 | 75.9% | yes | Fortinet FortiWeb | Fortinet FortiWeb Path Traversal Vulnerability |
@@ -27,16 +27,16 @@ _Generated 2026-12-20 10:54 UTC by cvetrack._
 | P1 | [CVE-2026-146888](https://nvd.nist.gov/vuln/detail/CVE-2026-146888) | 9.0 | 3.1% | yes | Mitel MiCollab | Mitel MiCollab OS Command Injection Vulnerability |
 | P1 | [CVE-2022-26771](https://nvd.nist.gov/vuln/detail/CVE-2022-26771) | 7.8 | 2.8% | yes | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability |
 | P1 | [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | 9.8 | 2.8% | yes | Barracuda Networks Email Security Gateway (ESG) | Barracuda Email Security Gateway OS Command Injection Vulnerability |
-| P1 | [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | 9.8 | 2.4% | yes | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability |
+| P1 | [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | 9.8 | 2.7% | yes | Ping Identity PingAM | Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability |
 | P1 | [CVE-2022-32793](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | 7.5 | 2.2% | yes | Apple Multiple Products | Apple Multiple Products Out-of-Bounds Write Vulnerability |
 | P1 | [CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | 9.9 | 2.1% | yes | Mitel MiCollab and MiVoice | Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability |
 | P1 | [CVE-2024-25608](https://nvd.nist.gov/vuln/detail/CVE-2024-25608) | 6.1 | 2.1% | yes | Liferay Portal and DXP | Liferay Portal and DXP Open Redirect Vulnerability |
 | P1 | [CVE-2024-3157](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | 9.6 | 1.9% | yes | Google Chromium | Google Chromium Out-of-Bounds Write Vulnerability |
+| P1 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | 5.3 | 1.7% | yes | Drupal Core | Drupal Core Missing Authorization Vulnerability |
 | P1 | [CVE-2026-146857](https://nvd.nist.gov/vuln/detail/CVE-2026-146857) | 7.2 | 1.6% | yes | Mitel MiCollab | Mitel MiCollab SQL Injection Vulnerability |
 | P1 | [CVE-2026-155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | 8.1 | 1.6% | yes | Mitel MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability |
 | P1 | [CVE-2026-58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | 9.8 | 1.6% | yes | Veeam Service Provider Console | Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability |
 | P1 | [CVE-2025-46337](https://nvd.nist.gov/vuln/detail/CVE-2025-46337) | 10.0 | 1.6% | yes | ADOdb ADOdb | ADOdb SQL Injection Vulnerability |
-| P1 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | 5.3 | 1.6% | yes | Drupal Core | Drupal Core Missing Authorization Vulnerability |
 | P1 | [CVE-2026-146879](https://nvd.nist.gov/vuln/detail/CVE-2026-146879) | 6.5 | 1.6% | yes | Mitel MiCollab | Mitel MiCollab Use of Hard-coded Credentials Vulnerability |
 | P1 | [CVE-2026-58072](https://nvd.nist.gov/vuln/detail/CVE-2026-58072) | 9.9 | 1.4% | yes | Veeam Service Provider Console | Veeam Service Provider Console Path Traversal Vulnerability |
 | P1 | [CVE-2026-120017](https://nvd.nist.gov/vuln/detail/CVE-2026-120017) | 10.0 | 1.3% | yes | SAP NetWeaver AS ABAP and ABAP Platform | SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability |
