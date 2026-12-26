@@ -1,23 +1,22 @@
 ## CVEs published in the last 1 day(s), CVSS >= 9
 
-_Generated 2026-12-25 12:21 UTC by cvetrack._
+_Generated 2026-12-26 11:46 UTC by cvetrack._
 
-**P1** 0 · **P2** 0 · **P3** 13 · **P4** 0 · **Total** 13
+**P1** 0 · **P2** 0 · **P3** 12 · **P4** 0 · **Total** 12
 
 | Priority | CVE | CVSS | EPSS | KEV | Affects | Summary |
 |---|---|---|---|---|---|---|
-| P3 | [CVE-2026-159443](https://nvd.nist.gov/vuln/detail/CVE-2026-159443) | 10.0 | - |  |  | facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in... |
-| P3 | [CVE-2026-159562](https://nvd.nist.gov/vuln/detail/CVE-2026-159562) | 9.9 | - |  |  | Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled,... |
-| P3 | [CVE-2026-159564](https://nvd.nist.gov/vuln/detail/CVE-2026-159564) | 9.9 | - |  |  | Argo CD 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 contains an argument injection vulnerability that allows authenticated users with... |
-| P3 | [CVE-2026-159640](https://nvd.nist.gov/vuln/detail/CVE-2026-159640) | 9.9 | - |  |  | Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated... |
-| P3 | [CVE-2020-37295](https://nvd.nist.gov/vuln/detail/CVE-2020-37295) | 9.8 | - |  |  | node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add... |
-| P3 | [CVE-2026-128955](https://nvd.nist.gov/vuln/detail/CVE-2026-128955) | 9.8 | - |  |  | Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could... |
-| P3 | [CVE-2026-159612](https://nvd.nist.gov/vuln/detail/CVE-2026-159612) | 9.6 | - |  |  | An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API... |
-| P3 | [CVE-2026-113346](https://nvd.nist.gov/vuln/detail/CVE-2026-113346) | 9.3 | - |  |  | Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain... |
-| P3 | [CVE-2026-143802](https://nvd.nist.gov/vuln/detail/CVE-2026-143802) | 9.3 | - |  |  | Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend,... |
-| P3 | [CVE-2026-155576](https://nvd.nist.gov/vuln/detail/CVE-2026-155576) | 9.2 | - |  |  | Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8 - The record copy task processed... |
-| P3 | [CVE-2026-159417](https://nvd.nist.gov/vuln/detail/CVE-2026-159417) | 9.1 | - |  |  | Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over... |
-| P3 | [CVE-2026-159629](https://nvd.nist.gov/vuln/detail/CVE-2026-159629) | 9.1 | - |  |  | The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated... |
-| P3 | [CVE-2026-128953](https://nvd.nist.gov/vuln/detail/CVE-2026-128953) | 9.0 | - |  |  | Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An... |
+| P3 | [CVE-2026-146900](https://nvd.nist.gov/vuln/detail/CVE-2026-146900) | 9.9 | - |  |  | In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport (HTTP/WebSocket) message... |
+| P3 | [CVE-2026-103052](https://nvd.nist.gov/vuln/detail/CVE-2026-103052) | 9.8 | - |  |  | In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to... |
+| P3 | [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) | 9.8 | - |  |  | Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to... |
+| P3 | [CVE-2026-160131](https://nvd.nist.gov/vuln/detail/CVE-2026-160131) | 9.8 | - |  |  | @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands... |
+| P3 | [CVE-2026-108172](https://nvd.nist.gov/vuln/detail/CVE-2026-108172) | 9.6 | - |  |  | Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives... |
+| P3 | [CVE-2026-112890](https://nvd.nist.gov/vuln/detail/CVE-2026-112890) | 9.3 | - |  |  | InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection. |
+| P3 | [CVE-2026-110355](https://nvd.nist.gov/vuln/detail/CVE-2026-110355) | 9.2 | - |  |  | In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where... |
+| P3 | [CVE-2026-105084](https://nvd.nist.gov/vuln/detail/CVE-2026-105084) | 9.1 | - |  |  | translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing. |
+| P3 | [CVE-2026-150061](https://nvd.nist.gov/vuln/detail/CVE-2026-150061) | 9.1 | - |  |  | Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user... |
+| P3 | [CVE-2026-160086](https://nvd.nist.gov/vuln/detail/CVE-2026-160086) | 9.1 | - |  |  | authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that... |
+| P3 | [CVE-2026-160090](https://nvd.nist.gov/vuln/detail/CVE-2026-160090) | 9.1 | - |  |  | OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only... |
+| P3 | [CVE-2026-160093](https://nvd.nist.gov/vuln/detail/CVE-2026-160093) | 9.1 | - |  |  | OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email... |
 
 Priority: **P1** Known exploited in the wild (CISA KEV); **P2** High exploit probability (EPSS >= 10%); **P3** Critical severity (CVSS >= 9.0); **P4** Monitor.
