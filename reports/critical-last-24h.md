@@ -1,22 +1,21 @@
 ## CVEs published in the last 1 day(s), CVSS >= 9
 
-_Generated 2026-12-26 11:46 UTC by cvetrack._
+_Generated 2026-12-27 11:53 UTC by cvetrack._
 
-**P1** 0 · **P2** 0 · **P3** 12 · **P4** 0 · **Total** 12
+**P1** 0 · **P2** 0 · **P3** 11 · **P4** 0 · **Total** 11
 
 | Priority | CVE | CVSS | EPSS | KEV | Affects | Summary |
 |---|---|---|---|---|---|---|
-| P3 | [CVE-2026-146900](https://nvd.nist.gov/vuln/detail/CVE-2026-146900) | 9.9 | - |  |  | In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport (HTTP/WebSocket) message... |
-| P3 | [CVE-2026-103052](https://nvd.nist.gov/vuln/detail/CVE-2026-103052) | 9.8 | - |  |  | In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to... |
-| P3 | [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) | 9.8 | - |  |  | Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to... |
-| P3 | [CVE-2026-160131](https://nvd.nist.gov/vuln/detail/CVE-2026-160131) | 9.8 | - |  |  | @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands... |
-| P3 | [CVE-2026-108172](https://nvd.nist.gov/vuln/detail/CVE-2026-108172) | 9.6 | - |  |  | Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives... |
-| P3 | [CVE-2026-112890](https://nvd.nist.gov/vuln/detail/CVE-2026-112890) | 9.3 | - |  |  | InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection. |
-| P3 | [CVE-2026-110355](https://nvd.nist.gov/vuln/detail/CVE-2026-110355) | 9.2 | - |  |  | In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where... |
-| P3 | [CVE-2026-105084](https://nvd.nist.gov/vuln/detail/CVE-2026-105084) | 9.1 | - |  |  | translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing. |
-| P3 | [CVE-2026-150061](https://nvd.nist.gov/vuln/detail/CVE-2026-150061) | 9.1 | - |  |  | Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user... |
-| P3 | [CVE-2026-160086](https://nvd.nist.gov/vuln/detail/CVE-2026-160086) | 9.1 | - |  |  | authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that... |
-| P3 | [CVE-2026-160090](https://nvd.nist.gov/vuln/detail/CVE-2026-160090) | 9.1 | - |  |  | OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only... |
-| P3 | [CVE-2026-160093](https://nvd.nist.gov/vuln/detail/CVE-2026-160093) | 9.1 | - |  |  | OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email... |
+| P3 | [CVE-2026-160191](https://nvd.nist.gov/vuln/detail/CVE-2026-160191) | 9.8 | - |  |  | Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before... |
+| P3 | [CVE-2026-160205](https://nvd.nist.gov/vuln/detail/CVE-2026-160205) | 9.8 | - |  |  | dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via... |
+| P3 | [CVE-2026-160222](https://nvd.nist.gov/vuln/detail/CVE-2026-160222) | 9.8 | - |  |  | Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-... |
+| P3 | [CVE-2026-160227](https://nvd.nist.gov/vuln/detail/CVE-2026-160227) | 9.8 | - |  |  | PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of... |
+| P3 | [CVE-2026-160235](https://nvd.nist.gov/vuln/detail/CVE-2026-160235) | 9.8 | - |  |  | Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns... |
+| P3 | [CVE-2026-160415](https://nvd.nist.gov/vuln/detail/CVE-2026-160415) | 9.8 | - |  |  | Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO... |
+| P3 | [CVE-2026-160190](https://nvd.nist.gov/vuln/detail/CVE-2026-160190) | 9.4 | - |  |  | Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW:... |
+| P3 | [CVE-2026-156692](https://nvd.nist.gov/vuln/detail/CVE-2026-156692) | 9.3 | - |  |  | Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids... |
+| P3 | [CVE-2026-156691](https://nvd.nist.gov/vuln/detail/CVE-2026-156691) | 9.2 | - |  |  | Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of... |
+| P3 | [CVE-2026-160189](https://nvd.nist.gov/vuln/detail/CVE-2026-160189) | 9.1 | - |  |  | Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW:... |
+| P3 | [CVE-2026-160414](https://nvd.nist.gov/vuln/detail/CVE-2026-160414) | 9.1 | - |  |  | OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's... |
 
 Priority: **P1** Known exploited in the wild (CISA KEV); **P2** High exploit probability (EPSS >= 10%); **P3** Critical severity (CVSS >= 9.0); **P4** Monitor.
